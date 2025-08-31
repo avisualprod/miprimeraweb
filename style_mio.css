@@ -1,0 +1,60 @@
+.lista_links {
+    margin-left: 950px
+}
+
+.navegacion {
+    height: 125px;
+    width: 1300px;
+    background-color: lightblue;
+    display: flex;
+}
+
+.seccion {
+    height: 700px; 
+    width: 1300px; 
+    background-color: cadetblue; 
+    display: flex; 
+    margin-top: 20px;
+}
+
+.articulo {
+    flex: 2; 
+    padding: 20px;
+}
+
+.lateral {
+    flex: 0.5; 
+    background-color: orange; 
+    padding: 20px;
+}
+
+.divisor {
+    height: 200px; 
+    width: 1300px; 
+    background-color: yellow;
+}
+
+#divisor_form {
+    height: 700px;
+}
+
+.pie {
+    height: 100px; 
+    width: 1300px; 
+    background-color: grey;
+}
+
+.logo {
+    height: 100px; 
+    width: 100px;
+    filter: drop-shadow(5px 5px 10px rgba(0, 0, 0, 0.5));
+}
+
+h4 {
+    color: blue;
+    background-color: lightgrey;
+}
+
+.lista_pie {
+    color: white;
+}
